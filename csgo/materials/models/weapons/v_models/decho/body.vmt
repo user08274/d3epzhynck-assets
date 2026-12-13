@@ -1,0 +1,21 @@
+"VertexLitGeneric"
+{
+	$basetexture "models\weapons\v_models\decho\color"
+	$phongexponenttexture "models\weapons\v_models\decho\exponent5"
+	$bumpmap "models\weapons\v_models\decho\body_n"
+
+	"$phongalbedotint"         "1"
+	"$phongdisablehalflambert" "1"
+	"$phong"                   "1"
+	"$basemapalphaphongmask"   "1"
+	"$envmap"                  "env_cubemap"
+	"$envmapfresnel"           "1"
+	
+	
+	"$phongboost" "1"
+	"$phongalbedoboost" "60"
+	"$phongfresnelranges" "[.8 0.8 1]" 
+	$envmaptint 		"[.1 .1 .12]"
+}
+
+

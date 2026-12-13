@@ -1,0 +1,17 @@
+"Vertexlitgeneric"
+{
+"$baseTexture" "models\weapons\v_models\usr\weapon_l115a3_scope_col"
+"$bumpmap" "models\weapons\v_models\usr\weapon_l115a3_scope_n"
+"$PhongExponent" "100"
+"$normalmapalphaenvmapmask" 1
+"$envmap" "env_cubemap"
+"$envmaptint" "[.142 .098 .054]"
+"$phong" 		"1"
+"$translucent" 		"1"
+"$phongboost" ".1"
+"$phongfresnelranges" "[2 3 5]"
+"$halflambert" "1"
+"$ambientocclusion" "1"
+"$surfaceprop" "glass"
+
+}

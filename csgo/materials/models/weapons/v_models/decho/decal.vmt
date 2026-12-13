@@ -1,0 +1,11 @@
+"VertexLitGeneric"
+{
+	"$basetexture"					"models\weapons\v_models\decho\decal_col"
+	"$bumpmap"					"models\weapons\v_models\decho\decal_nml"
+
+$additive 1
+$alpha 0
+
+}
+
+

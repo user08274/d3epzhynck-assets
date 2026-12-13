@@ -1,0 +1,10 @@
+"VertexLitGeneric"
+{
+	$baseTexture "models\weapons\v_models\fr3nzymov1337_MW3\usp45_knife\weapon_usp45_col"
+	$bumpmap "models\weapons\v_models\fr3nzymov1337_MW3\usp45_knife\weapon_usp45_nml"
+	$phong	1
+	$nocull 1
+	//$phongexponent 1
+	$phongboost	2
+	$phongfresnelranges	"[.03 .02 .07]"
+}

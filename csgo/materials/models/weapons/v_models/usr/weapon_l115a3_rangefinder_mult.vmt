@@ -1,0 +1,14 @@
+"Unlitgeneric"
+{
+"$baseTexture" "models\weapons\v_models\usr\weapon_l115a3_rangefinder_mult"
+"$translucent" "1"
+"Proxies" 
+{ 
+"AnimatedTexture" 
+{ 
+"animatedTextureVar" "$basetexture" 
+"animatedTextureFrameNumVar" "$frame" 
+"animatedTextureFrameRate" "1" 
+}
+} 
+}
